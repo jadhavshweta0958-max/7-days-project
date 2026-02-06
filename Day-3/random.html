@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>random</title>
+</head>
+<body>
+
+    <input type="text" name="" id="uservalueid">
+    <button onclick="status()" >
+        check
+    </button>
+    <h1 id="statusid">Status</h1>
+    <script>
+        let uservalue = document.getElementById("uservalueid");
+        console.log(uservalue);
+        let statusmessage = document.getElementById("statusid")
+        let randomnumber = Math.ceil(Math.random()*10)
+
+        function status(){
+            let userenteredvalue = uservalue.value;
+            console.log(userenteredvalue);
+            //console.log(randomnumber);
+            //console.log(typeof(userenteredvalue));
+        
+            let convertint= parseInt(userenteredvalue)
+            if(convertint===randomnumber)
+        {
+            statusmessage.textContent="status:winning the game";
+
+        }else if(convertint>randomnumber){
+            statusmessage.textContent="status:your value is greater";
+        }
+        else if(convertint<randomnumber){
+            statusmessage.textContent="status:your value is lesser";
+        }
+        else{
+            alert(" Please enter any value")
+
+        }
+    }
+          
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>promise</title>
+</head>
+<body>
+    <script>
+        let proms = new
+        Promise((resolve,reject)=>{
+            let number = 5;
+            if (number%2===0){
+                resolve("the number is divisible")
+            }else{
+                reject("the number is not divisible")
+            }
+        });
+        proms
+        .then((x)=>{
+          console.log(x);
+        })
+        .catch((y)=>{
+          console.log(y);
+        })
+    </script>
+
+    
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>timer Demo</title>
+</head>
+<body>
+    <input type="text" id="studentcountid" placeholder="Enter student count">
+    <button onclick="status()">Check</button>
+    <h1 id="statusid"></h1>
+    <h1 id=timerstatus></h1>
+    <script>
+        let message = document.getElementById("statusid");
+        let inputid = document.getElementById("studentcountid");
+         let timermessage= document.getElementById("timerstatus");
+         let count=0;
+         let timer=setInterval(()=>{
+            count++;
+            timermessage.textContent="Timer:"+count;
+            if(count===5){
+                message.textContent="💥Time is over!bomb blast🚀🚀🚀🚀";
+                clearInterval(timer);
+
+            }
+
+         },1000);
+         function status(){
+            if(inputid.value===""){
+                alert("Please enter how many students left the class");
+                return;
+            }
+            
+            let integervalue=parseInt(inputid.value);
+            if(integervalue===60){
+                message.textContent="All student are out of the class";
+                clearInterval(timer);
+         }else{
+            message.textContent="Some student are still inside";
+         }
+        }
+    </script>
+
+</body>
+</html>

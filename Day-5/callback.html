@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Callback</title>
+</head>
+<body>
+    <script>
+        function add(a,b,fun){
+        console.log("Addition of two number is:",a+b);
+        fun(5,6,mul)
+    }
+    function sub(a,b,fun){
+        console.log("sub calliiing:",a-b);
+        fun(5,5)
+    }
+    function mul(a,b){
+        console.log("multiplication is:",a*b);
+        
+    }
+    add(2,3,div)
+    function div(a,b){
+        console.log("division is:",a/b);
+        
+    }
+    sub(2,5,mul)
+
+
+
+
+   
+    </script>
+</body>
+</html>

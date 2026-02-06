@@ -1,0 +1,48 @@
+.main-heading{
+    color:green;
+    background-color:aqua;
+    text-align:center;
+    font-size:50px;
+    font-weight:bold;
+    border:5px dotted black;
+
+
+}
+
+.main-heading:hover{
+    box-shadow: 10px 10px 20px red;
+}
+.butten-style{
+    background-color: rgb(10, 238, 67);
+    padding: 30px;
+    font-size: 20px;
+    margin: 30px;
+    border: 3px solid black;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50;
+    border-bottom-right-radius: 40px;
+
+}
+.butten-style:hover{
+    box-shadow: 10px 10px blue;
+
+}
+.box1{
+    height: 300px;
+    width: 400px;
+    border: 10px solid black ;
+    border-radius: 40px;
+    
+
+}
+
+#image-style{
+    height: 280px ;
+    width: 350px;
+    border-radius: 10px;
+    padding: 20px;
+    
+}
+.box1:hover{
+    box-shadow: 20px 20px rgb(32, 31, 32);
+}

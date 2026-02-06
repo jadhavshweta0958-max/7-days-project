@@ -1,0 +1,171 @@
+.main{
+    display: flex;
+     justify-content: center;
+    align-items:center ;
+    height: 15vh;
+  
+    background-color: blanchedalmond;
+
+
+
+}
+.main-head{
+    display: flex;
+    justify-content: start;
+    padding: 20px;
+    flex-direction: row;
+    align-items: start;
+    height: 15vh;
+    margin-top: 15px;
+    margin-left: 50px;
+   
+
+    
+
+
+   
+
+}
+.sub-head{
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    height: 20vh;
+    gap: 10px;
+     margin-left: 40%;
+     margin-bottom: 110px;
+      margin-top: 15px;
+
+
+}
+.logo{
+    height: 80px;
+    width: 90px;
+    display: flex;
+    border-radius: 20px;
+    margin-right: 40px;
+}
+.head1{
+    font-size: 40px;
+}
+.img-style{
+    margin-top: 20px;
+     justify-content: space-around;
+
+}
+.headline{
+    background-color: pink;
+    color: black;
+
+}
+
+
+.mainimage{
+    display: flex;
+    gap: 100px;
+    
+
+}
+
+.image{
+    height: 200px;
+    width: 200px;
+    border-radius: 10px;
+    gap: 30px;
+}
+
+.flower1{
+    height: 260px;
+    width: 200px;
+    display: flex;
+    border: 2px solid black;
+    color: black;
+    margin-left: 50px;
+    border-radius: 10px;
+    flex-direction: column;
+    
+    
+}
+.flower1:hover{
+   box-shadow: 10px 10px 10px black;
+   
+    
+}
+.flower2:hover{
+   box-shadow: 10px 10px 10px black;
+}
+.flower3:hover{
+   box-shadow: 10px 10px 10px black;
+}
+.flower4:hover{
+   box-shadow: 10px 10px 10px black;
+}
+
+.flower2{
+    height: 265px;
+    width: 200px;
+    display: flex;
+    border: 2px solid black;
+    color: black;
+    border-radius: 10px;
+    flex-direction: column;
+    
+    
+}
+
+.flower3{
+    height: 260px;
+    width: 200px;
+    display: flex;
+    border: 2px solid black;
+    color: black;
+    border-radius: 10px;
+    flex-direction: column;
+    
+}
+.flower4{
+    height: 260px;
+    width: 200px;
+    display: flex;
+    border: 2px solid black;
+    color: black;
+    border-radius: 10px;
+    flex-direction: column;
+   
+    
+}
+.bg-image{
+    margin-left: 20px;
+    justify-content: space-around;
+    
+}
+.linked{
+    display: flex;
+    flex-direction: row;
+     background-color: rgb(250, 195, 223);
+    height:45vh ;
+    margin-top: 20px;
+    
+}
+.link1{
+   
+    margin-left: 90px;
+}
+.link2{
+    margin-left: 160px;
+}
+.main-link{
+    display: flex;
+   
+
+}
+.link3{
+    margin-left: 200px;
+}
+.link4{
+    margin-left: 230px;
+}
+
+
+
+

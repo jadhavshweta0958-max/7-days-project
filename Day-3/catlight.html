@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Catlight</title>
+    <style>
+        .bulbstyle{
+            height: 250px;
+            width: 250px;
+        }
+        .on{ 
+            background-color: red;
+            color: white;
+            padding:10px;
+            border-radius: 20px;
+            margin-top: 10px;
+        }
+        .off{ 
+            background-color: green;
+            color: white;
+            padding:10px;
+            border-radius: 20px;
+             margin-top: 10px;
+        }
+        .image-cotainer{
+            display: flex;
+            flex-direction: column;
+        }
+        .main-parent{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            height: 100vh;
+            align-items: center;
+            background-color: black;
+
+        }
+
+    </style>
+
+</head>
+<body>
+    <div class="main-parent">
+    <div class="image-cotainer">
+    <img class="bulbstyle" id="bulbid" src="https://smarthome-nachrüsten.de/wp-content/uploads/2020/06/vintage-gl%C3%BChbirne-retro-design-scaled.jpg" alt="bulbimage">
+    <img  class="bulbstyle" id="catid" src="https://tse3.mm.bing.net/th/id/OIP.sEHGFDzRoLw36O-FETn5MwHaEJ?pid=ImgDet&w=200&h=111&c=7&o=7&rm=3" alt="catimage">
+    </div>
+    
+    <div>
+        <button onclick="bulbon()" class="on">Bulb On</button>
+        <button onclick="bulbof()" class="off"> Bulb Of</button>
+    </div>
+    </div>
+    <script>
+        let bulbimage = document.getElementById("bulbid");
+        console.log("bulbimage");
+        let catimage = document.getElementById("catid");
+        console.log("catimage");
+
+        function bulbon(){
+            //console.log("bulbon");
+            bulbimage.src="https://smarthome-nachrüsten.de/wp-content/uploads/2020/06/vintage-gl%C3%BChbirne-retro-design-scaled.jpg";
+             catimage.src="https://tse3.mm.bing.net/th/id/OIP.sEHGFDzRoLw36O-FETn5MwHaEJ?pid=ImgDet&w=200&h=111&c=7&o=7&rm=3";
+        }
+        function bulbof(){
+            //console.log("bulboff");
+            bulbimage.src="https://th.bing.com/th/id/OIP.a37_FoMM9TRb3kQrxm1cQAAAAA?w=127&h=189&c=7&r=0&o=7&pid=1.7&rm=3";
+             catimage.src="https://th.bing.com/th/id/OIP._08D5EEqItLZKKxi0fHVqQHaE5?w=297&h=197&c=7&r=0&o=7&pid=1.7&rm=3";
+        }
+
+        
+    </script>
+
+    
+</body>
+</html>

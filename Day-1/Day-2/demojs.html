@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+</head>
+<body>
+    <h1 id="mainheading"style="background-color: red;" >close the door</h1>
+    <button onclick="demo()" style="background-color: antiquewhite;" >push</button>
+    <button onclick="demo1()"style="background-color: red;">pull</button>
+    <script>
+        let h1tag=document.getElementById("mainheading");
+        console.log(h1tag);
+        function demo(){
+            h1tag.textContent="open the door";
+            h1tag.style.color="green";
+
+
+        }
+        function demo1(){
+            h1tag.textContent="close the door";
+            h1tag.style.color="red";
+        }
+        
+    </script>
+</body>
+</html>

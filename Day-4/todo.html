@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Document</title>
+    <style>
+        .maindiv{
+            display: flex;
+        flex-direction: column;
+        justify-content: start;
+        height:100vh;
+        align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="maindiv">
+        <h1>Todos Project</h1>
+        <div >
+            <input type="text" name=""id="uservalueid" placeholder="enter any task">
+            <button onclick="statusme()">Add</button>
+            <ol id="orderedlistid">
+                
+                 
+            </ol>
+
+        </div>
+    </div>
+    <script>
+        let orderedlist=document.getElementById("orderedlistid");
+        //console.log(orderlist);
+        let userenteredvalue =document.getElementById("uservalueid");
+        //console.log(orderlist);
+        let array=[];
+        function statusme(){
+            if(userenteredvalue.value===""){
+                alert("Enter any task");
+            }else{
+                array.push(userenteredvalue.value);
+                userenteredvalue.value="";
+                //console.log(array);
+                orderedlist.innerHTML="";
+                render()
+            }
+
+        }
+        function render(){
+            array.forEach((item,index)=>{
+                let list=document.createElement("li");
+                list.textContent=item
+                orderedlist.appendChild(list)
+                let editbutton=document.createElement("button");
+                editbutton.textContent="Edit";
+                editbutton.onclick=function(){
+                    let userupdatedvalue=prompt("enter updated value",item);
+                    array[index]=userupdatedvalue;
+                    orderedlist.innerHTML="";
+                    console.log(array);
+                    render()
+                }
+                list.appendChild(editbutton);
+                let deletebutton=document.createElement("button");
+                deletebutton.textContent="delete";
+                deletebutton.onclick=()=>{
+                    array.splice(index,1)
+                    orderedlist.innerHTML="";
+                    render()
+
+                }
+                list.appendChild(deletebutton)
+
+
+
+            })
+        }
+    </script>
+
+</body>
+</html>
